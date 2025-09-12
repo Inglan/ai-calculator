@@ -36,7 +36,11 @@ export default function Home() {
       }),
     });
     const response = await request.json();
-    setDisplay(response.choices[0].message.content);
+    const number = response.choices[0].message.content.replace(
+      /<think>[\s\S]*?<\/think>/g,
+      "",
+    );
+    setDisplay(number);
     setLoading(false);
   };
 
