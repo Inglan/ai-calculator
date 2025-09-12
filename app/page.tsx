@@ -16,6 +16,7 @@ export default function Home() {
   const clear = () => {
     setDisplay("");
   };
+
   const calculate = async () => {
     setLoading(true);
     const request = await fetch("https://ai.hackclub.com/chat/completions", {
